@@ -1,0 +1,19 @@
+09:34:13.619 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  /Users/saikumarmunduri/eclipse-workspace/java-practice/Opencart100/master.xml
+
+09:34:27.237 [main] INFO  testCases.TC_001AccountRegTest - *** Starting TC001_AccountRegTest ***
+09:34:28.645 [main] INFO  testCases.TC_001AccountRegTest - Clicked on my Account link
+09:34:31.177 [main] INFO  testCases.TC_001AccountRegTest - Clicked on Register Link
+09:34:31.182 [main] INFO  testCases.TC_001AccountRegTest - Providing customer details
+09:34:35.389 [main] INFO  testCases.TC_001AccountRegTest - Validating expected Message
+09:34:35.515 [main] INFO  testCases.TC_001AccountRegTest - Your Account has been created
+09:34:35.516 [main] INFO  testCases.TC_001AccountRegTest - *** Finishing TC001_AccountRegTest ***
+09:34:46.352 [main] INFO  testCases.TC_002LoginTest - *** Starting TC001_AccountRegTest ***
+09:34:47.241 [main] INFO  testCases.TC_002LoginTest - Clicked on Register Link
+09:34:48.240 [main] INFO  testCases.TC_002LoginTest - Clicked on Login Link
+09:34:51.434 [main] INFO  testCases.TC_002LoginTest - *** Finishing TC002_LoginTest ***
+09:35:01.735 [main] INFO  testCases.TC_004SearchProductTest - Starting TC_004_SearchProductTest
+09:35:05.303 [main] INFO  testCases.TC_004SearchProductTest - Finished TC_004_SearchProductTest
+09:35:14.727 [main] INFO  testCases.TC_005AddToCartPage - Starting TC_005_AddToCartPageTest
+09:35:20.787 [main] INFO  testCases.TC_005AddToCartPage - Add to Cart test passed successfully.
+09:35:20.788 [main] INFO  testCases.TC_005AddToCartPage - Finished TC_005_AddToCartPageTest
